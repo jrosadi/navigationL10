@@ -1,6 +1,6 @@
-import { Tabs } from "expo-router";
-import { Ionicons } from "@expo/vector-icons";
 import colors from "@/styles/colors";
+import { Ionicons } from "@expo/vector-icons";
+import { Tabs } from "expo-router";
 
 export default function TabsLayout() {
   return (
@@ -53,6 +53,19 @@ export default function TabsLayout() {
               name={focused ? "school" : "school-outline"}
               size={24}
               color={color}
+            />
+          ),
+        }}
+      />
+      <Tabs.Screen
+        name="micah"
+        options={{
+          headerTitle: "Micah",
+          tabBarIcon: ({ focused, color }) => (
+            <Ionicons
+              name={focused ? "man" : "man-outline"}
+              size={24}
+              color={"yellow"}
             />
           ),
         }}
